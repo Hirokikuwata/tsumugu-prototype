@@ -3,6 +3,10 @@
 「ユーザーがAIに何かを教え、AIがそれを覚え、成長し、ユーザーを必要とする」体験（Need to be Needed）を検証するためのプロトタイプです。
 キャラクターはすべてAIが演じる架空の人物であり、罪悪感で再訪を促すような設計は行っていません。
 
+## 製作者
+[Hirokikuwata](https://github.com/Hirokikuwata)
+[kosho-jiang](https://github.com/kosho-jiang)
+[aratakahara](https://github.com/aratakahara)
 ## 起動方法
 
 Node.js 20 以上を想定しています。
