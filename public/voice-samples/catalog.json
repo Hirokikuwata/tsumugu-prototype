@@ -1,0 +1,337 @@
+{
+  "model": "gemini-3.8-flash-lite-tts",
+  "text": "元気にしてる？こっちはね、最近ちょっと忙しいけど、毎日楽しくやってるよ。また話そうね。",
+  "createdAt": "2026-11-18T11:17:28.164Z",
+  "voices": [
+    {
+      "name": "Zephyr",
+      "features": {
+        "pitch": 11.658357488925118,
+        "pitchRange": 3.264585086038915,
+        "brightness": 1249.9618998179935,
+        "rate": 7.222222222222222,
+        "voicedSec": 4.16
+      },
+      "file": "Zephyr.wav"
+    },
+    {
+      "name": "Puck",
+      "features": {
+        "pitch": 4.813130114677003,
+        "pitchRange": 6.934339736862103,
+        "brightness": 1252.9959357325201,
+        "rate": 9.541984732824426,
+        "voicedSec": 3.46
+      },
+      "file": "Puck.wav"
+    },
+    {
+      "name": "Charon",
+      "features": {
+        "pitch": 7.235824208771778,
+        "pitchRange": 7.947094805695507,
+        "brightness": 1016.457558775746,
+        "rate": 8.529411764705882,
+        "voicedSec": 3.28
+      },
+      "file": "Charon.wav"
+    },
+    {
+      "name": "Kore",
+      "features": {
+        "pitch": 11.090954540320901,
+        "pitchRange": 3.92697186066313,
+        "brightness": 1315.4320096505626,
+        "rate": 6.0606060606060606,
+        "voicedSec": 4.28
+      },
+      "file": "Kore.wav"
+    },
+    {
+      "name": "Fenrir",
+      "features": {
+        "pitch": 10.435280626030192,
+        "pitchRange": 6.359158634932732,
+        "brightness": 1236.5925423112308,
+        "rate": 8.074534161490682,
+        "voicedSec": 3.24
+      },
+      "file": "Fenrir.wav"
+    },
+    {
+      "name": "Leda",
+      "features": {
+        "pitch": 14.149133494011387,
+        "pitchRange": 5.042218083104126,
+        "brightness": 1163.605485478689,
+        "rate": 6.1440677966101696,
+        "voicedSec": 4.24
+      },
+      "file": "Leda.wav"
+    },
+    {
+      "name": "Orus",
+      "features": {
+        "pitch": 9.74220172365558,
+        "pitchRange": 6.561785814755982,
+        "brightness": 1383.8071067379108,
+        "rate": 6.467661691542288,
+        "voicedSec": 3.58
+      },
+      "file": "Orus.wav"
+    },
+    {
+      "name": "Aoede",
+      "features": {
+        "pitch": 11.284154596134226,
+        "pitchRange": 2.849211602740649,
+        "brightness": 1332.058623978896,
+        "rate": 7.668711656441717,
+        "voicedSec": 3.86
+      },
+      "file": "Aoede.wav"
+    },
+    {
+      "name": "Callirrhoe",
+      "features": {
+        "pitch": 12.392568908619293,
+        "pitchRange": 3.6833721924242795,
+        "brightness": 1064.778493827751,
+        "rate": 7.894736842105264,
+        "voicedSec": 3.74
+      },
+      "file": "Callirrhoe.wav"
+    },
+    {
+      "name": "Autonoe",
+      "features": {
+        "pitch": 11.575855017511882,
+        "pitchRange": 6.753838638751835,
+        "brightness": 1154.975988489084,
+        "rate": 8.187134502923977,
+        "voicedSec": 3.96
+      },
+      "file": "Autonoe.wav"
+    },
+    {
+      "name": "Enceladus",
+      "features": {
+        "pitch": 6.405859523865668,
+        "pitchRange": 5.971826000060895,
+        "brightness": 1057.2713133443685,
+        "rate": 6.398104265402844,
+        "voicedSec": 3.3
+      },
+      "file": "Enceladus.wav"
+    },
+    {
+      "name": "Iapetus",
+      "features": {
+        "pitch": 6.417085177882434,
+        "pitchRange": 7.62278770417805,
+        "brightness": 1218.111859488144,
+        "rate": 7.211538461538462,
+        "voicedSec": 3.84
+      },
+      "file": "Iapetus.wav"
+    },
+    {
+      "name": "Umbriel",
+      "features": {
+        "pitch": 6.284335654908078,
+        "pitchRange": 9.698976090749886,
+        "brightness": 1010.1580960305055,
+        "rate": 7.734806629834254,
+        "voicedSec": 3.42
+      },
+      "file": "Umbriel.wav"
+    },
+    {
+      "name": "Algieba",
+      "features": {
+        "pitch": 2.863496988790073,
+        "pitchRange": 8.286664909210142,
+        "brightness": 1319.5730602755855,
+        "rate": 5.529953917050691,
+        "voicedSec": 3.82
+      },
+      "file": "Algieba.wav"
+    },
+    {
+      "name": "Despina",
+      "features": {
+        "pitch": 11.22886512839495,
+        "pitchRange": 4.853022578322916,
+        "brightness": 1060.6517613404199,
+        "rate": 6.919642857142857,
+        "voicedSec": 3.94
+      },
+      "file": "Despina.wav"
+    },
+    {
+      "name": "Erinome",
+      "features": {
+        "pitch": 12.578768923331918,
+        "pitchRange": 6.060858329616103,
+        "brightness": 1079.0729288474245,
+        "rate": 7.107843137254902,
+        "voicedSec": 4.06
+      },
+      "file": "Erinome.wav"
+    },
+    {
+      "name": "Algenib",
+      "features": {
+        "pitch": 5.802542988642321,
+        "pitchRange": 7.149817738103569,
+        "brightness": 1068.5908925089877,
+        "rate": 7.458563535911602,
+        "voicedSec": 3.1
+      },
+      "file": "Algenib.wav"
+    },
+    {
+      "name": "Rasalgethi",
+      "features": {
+        "pitch": 6.03404328929138,
+        "pitchRange": 8.63368001994041,
+        "brightness": 1207.878652045883,
+        "rate": 9.036144578313252,
+        "voicedSec": 3.46
+      },
+      "file": "Rasalgethi.wav"
+    },
+    {
+      "name": "Laomedeia",
+      "features": {
+        "pitch": 11.322527483168338,
+        "pitchRange": 4.458521917170039,
+        "brightness": 946.8036979781521,
+        "rate": 7.474226804123711,
+        "voicedSec": 4.26
+      },
+      "file": "Laomedeia.wav"
+    },
+    {
+      "name": "Achernar",
+      "features": {
+        "pitch": 12.982511225473864,
+        "pitchRange": 7.523364141690571,
+        "brightness": 1494.610595880308,
+        "rate": 7.142857142857143,
+        "voicedSec": 3.82
+      },
+      "file": "Achernar.wav"
+    },
+    {
+      "name": "Alnilam",
+      "features": {
+        "pitch": 8.443600946260784,
+        "pitchRange": 6.5883341856322994,
+        "brightness": 1348.9603636505037,
+        "rate": 6.76328502415459,
+        "voicedSec": 3.22
+      },
+      "file": "Alnilam.wav"
+    },
+    {
+      "name": "Schedar",
+      "features": {
+        "pitch": 5.744701387998189,
+        "pitchRange": 7.26458441636033,
+        "brightness": 1306.9853594082251,
+        "rate": 7.763975155279502,
+        "voicedSec": 3.64
+      },
+      "file": "Schedar.wav"
+    },
+    {
+      "name": "Gacrux",
+      "features": {
+        "pitch": 9.523931505062109,
+        "pitchRange": 6.26909338511911,
+        "brightness": 1342.347720494686,
+        "rate": 6.451612903225807,
+        "voicedSec": 3.4
+      },
+      "file": "Gacrux.wav"
+    },
+    {
+      "name": "Pulcherrima",
+      "features": {
+        "pitch": 3.636514037657874,
+        "pitchRange": 6.807944856562193,
+        "brightness": 1141.5572653263494,
+        "rate": 9.285714285714285,
+        "voicedSec": 3.92
+      },
+      "file": "Pulcherrima.wav"
+    },
+    {
+      "name": "Achird",
+      "features": {
+        "pitch": 5.628930839644192,
+        "pitchRange": 7.418419944625579,
+        "brightness": 1300.0043156707798,
+        "rate": 8.219178082191782,
+        "voicedSec": 3.44
+      },
+      "file": "Achird.wav"
+    },
+    {
+      "name": "Zubenelgenubi",
+      "features": {
+        "pitch": 3.9025951820388127,
+        "pitchRange": 6.387001580901351,
+        "brightness": 918.1059755503948,
+        "rate": 6.969696969696969,
+        "voicedSec": 3.76
+      },
+      "file": "Zubenelgenubi.wav"
+    },
+    {
+      "name": "Vindemiatrix",
+      "features": {
+        "pitch": 12.37357698513312,
+        "pitchRange": 4.85149197280214,
+        "brightness": 1346.5985121143185,
+        "rate": 8.333333333333334,
+        "voicedSec": 3.5
+      },
+      "file": "Vindemiatrix.wav"
+    },
+    {
+      "name": "Sadachbia",
+      "features": {
+        "pitch": 4.295691159542035,
+        "pitchRange": 7.075610935075676,
+        "brightness": 1133.8683042492605,
+        "rate": 8.682634730538922,
+        "voicedSec": 3.14
+      },
+      "file": "Sadachbia.wav"
+    },
+    {
+      "name": "Sadaltager",
+      "features": {
+        "pitch": 4.212706808440168,
+        "pitchRange": 6.065874686970891,
+        "brightness": 1255.6467786658397,
+        "rate": 6.63265306122449,
+        "voicedSec": 3.5
+      },
+      "file": "Sadaltager.wav"
+    },
+    {
+      "name": "Sulafat",
+      "features": {
+        "pitch": 13.153072425905279,
+        "pitchRange": 5.344656841308293,
+        "brightness": 1429.5078349577213,
+        "rate": 7.446808510638298,
+        "voicedSec": 4.1
+      },
+      "file": "Sulafat.wav"
+    }
+  ]
+}
